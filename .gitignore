@@ -1,0 +1,23 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw dataset & large local row-level derived files
+data/raw/*
+!data/raw/.gitkeep
+data/*.zip
+outputs/cleaned_delivered_orders.csv
+outputs/cleaned_refunds_audit.csv
+outputs/*.db
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
